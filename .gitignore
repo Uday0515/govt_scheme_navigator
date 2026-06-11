@@ -1,0 +1,32 @@
+# Virtual Environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Environment Variables (NEVER commit these!)
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Data files
+data/raw/
+data/processed/
+*.csv
+*.json
+
+# Vector Database
+data/vector_store/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
